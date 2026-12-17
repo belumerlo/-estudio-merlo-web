@@ -1,0 +1,84 @@
+// =====================================================================
+//  JUGADORES
+//  Para sumar a alguien: copiÃ¡ un bloque { ... }, pegalo debajo del
+//  Ãºltimo (separado por una coma) y cambiÃ¡ los datos.
+//
+//  foto:        dejala vacÃ­a ('') hasta tener la imagen; mientras tanto se
+//               muestran las iniciales. Cuando la tengas, subila a la
+//               carpeta "img" y escribÃ­ la ruta, por ejemplo: 'img/belu.jpg'
+//  historia:    para separar pÃ¡rrafos, usÃ¡ \n\n
+//  desbloqueadas / enDesarrollo: listas entre corchetes, cada una entre
+//               comillas y separadas por coma.
+//
+//  OJO con las comas: cada bloque termina en } y, si viene otro despuÃ©s,
+//  lleva coma: },   Si falta o sobra una, la secciÃ³n no se muestra.
+// =====================================================================
+
+window.JUGADORES = [
+  {
+    nombre: 'Belu',
+    iniciales: 'BM',
+    clase: 'Arquitecta de Automatizaciones',
+    foto: '',
+    historia: 'Una jugadora que pasÃ³ muchos aÃ±os en la industria alimenticia, donde aprendiÃ³ cÃ³mo funcionan los procesos reales: los papeles que van y vienen, las planillas que nadie quiere actualizar y las tareas que se repiten todos los dÃ­as.\n\nEn su aventura se especializÃ³ en Microsoft Power Platform y construyÃ³ apps, reportes y automatizaciones que les devolvieron horas a equipos enteros. Hoy guÃ­a las misiones de Estudio Merlo para que cada negocio deje atrÃ¡s el trabajo manual.',
+    desbloqueadas: ['Power Apps', 'Power Automate', 'Power BI', 'AutomatizaciÃ³n con IA', 'Integraciones con SAP', 'Desarrollo web'],
+    enDesarrollo: ['Agentes de inteligencia artificial', 'Nuevas tecnologÃ­as'],
+    especial: 'Convertir planillas en sistemas',
+    mision: 'Que ningÃºn equipo vuelva a perder horas en trabajo manual.'
+  },
+  {
+    nombre: 'El Chino',
+    iniciales: 'EC',
+    clase: 'GuardiÃ¡n de la Infraestructura',
+    foto: '',
+    historia: 'Un jugador que pasÃ³ aÃ±os en el sector tecnolÃ³gico y bancario, donde aprendiÃ³ cÃ³mo funcionan los entornos de misiÃ³n crÃ­tica: la complejidad de las integraciones, la importancia de la disponibilidad constante y la necesidad de que los sistemas operen sin fallas.\n\nEn su aventura se especializÃ³ en arquitectura Middleware e implementaciÃ³n de plataformas core, en el sector bancario y financiero y en consultorÃ­a IT e infraestructura empresarial. DiseÃ±a y despliega soluciones robustas, con soporte de alto nivel, para que los procesos de negocio funcionen de manera segura, estable y eficiente.',
+    desbloqueadas: ['WebSphere Application Server', 'IBM MQ', 'Cobis (TS & Kernel)', 'Red Hat & AIX', 'SQL Server & Sybase', 'Google Cloud Platform', 'Soporte N2 e Implementaciones'],
+    enDesarrollo: [],
+    especial: 'Mantener en pie los sistemas que no pueden fallar',
+    mision: 'Que cada proceso de negocio funcione de forma segura, estable y eficiente.'
+  },
+  {
+    nombre: 'Paz',
+    iniciales: 'PM',
+    clase: 'Estratega Visual',
+    foto: '',
+    historia: 'Una jugadora que trabaja en el Ã¡rea de Compras y Suministros, donde aprendiÃ³ cÃ³mo funcionan los procesos administrativos desde adentro: la gestiÃ³n de pedidos, la bÃºsqueda y evaluaciÃ³n de proveedores, los presupuestos y todo lo que hace falta para que las cosas sucedan.\n\nEn su aventura tambiÃ©n desbloqueÃ³ el diseÃ±o y la comunicaciÃ³n visual: transforma ideas en piezas grÃ¡ficas, presentaciones y materiales que combinan estÃ©tica, claridad y funcionalidad.\n\nLe gusta encontrar soluciones prÃ¡cticas, organizar la informaciÃ³n y lograr que cada proyecto no solo funcione bien, sino que tambiÃ©n estÃ© bien presentado.',
+    desbloqueadas: ['GestiÃ³n de pedidos', 'EvaluaciÃ³n de proveedores', 'Presupuestos', 'Piezas grÃ¡ficas', 'Presentaciones', 'ComunicaciÃ³n visual'],
+    enDesarrollo: [],
+    especial: 'Ordenar la informaciÃ³n y darle forma',
+    mision: 'Que cada proyecto funcione bien y, ademÃ¡s, estÃ© bien presentado.'
+  },
+  {
+    nombre: 'MartÃ­n',
+    iniciales: 'MM',
+    clase: 'Explorador TecnolÃ³gico',
+    foto: '',
+    historia: 'Un jugador curioso al que le gusta descubrir nuevas tecnologÃ­as, experimentar con herramientas y encontrar soluciones a los desafÃ­os que aparecen en el camino.\n\nDurante su aventura ha adquirido experiencia en plataformas CCaaS, especialmente en la administraciÃ³n de Five9, trabajando con herramientas de automatizaciÃ³n, integraciones e inteligencia artificial aplicadas a centros de contacto.\n\nFuera de su misiÃ³n principal, disfruta explorar nuevas ideas y desarrollar proyectos propios. No tiene todas las habilidades desbloqueadas, pero cada desafÃ­o representa una oportunidad para seguir aprendiendo.',
+    desbloqueadas: ['Plataformas CCaaS y Five9', 'AdministraciÃ³n de sistemas', 'AutomatizaciÃ³n e integraciones', 'Soluciones para centros de contacto'],
+    enDesarrollo: ['Inteligencia artificial aplicada', 'Desarrollo de aplicaciones', 'Nuevas tecnologÃ­as'],
+    especial: 'Aprender haciendo',
+    mision: 'Seguir explorando, experimentando y acumulando experiencia.'
+  }, 
+    {
+    nombre: 'Gastón',
+    iniciales: 'GA',
+    clase: 'Estratega Comercial',
+    foto: '',
+    historia: 'Hay quienes construyen software. Otros diseñan procesos. Algunos lideran proyectos. Gastón aprendió a conectar todo.\n\nForjado en la industria, entre plantas, proyectos y operaciones críticas, desarrolló una habilidad poco común: encontrar claridad donde otros ven complejidad. Mientras algunos observan datos dispersos y procesos aislados, él ve sistemas, conexiones y oportunidades de mejora.\n\nCon la ingeniería como base y la automatización e inteligencia artificial como herramientas, transforma información en decisiones y decisiones en resultados.\n\nHoy trabaja en la intersección entre industria, negocios e inteligencia artificial, diseñando soluciones que simplifican lo complejo, aceleran el crecimiento y convierten ideas en acción.',
+    desbloqueadas: ['Gestión de Operaciones, Proyectos y Mantenimiento', 'Automatización de Procesos', 'Mejora Continua', 'Estrategia Comercial'],
+    enDesarrollo: ['Agentes IA especializados para industria', 'Automatización comercial end-to-end', 'Sistemas autónomos de gestión operativa', 'Arquitectura de negocios impulsada por IA'],
+    especial: 'Transformar complejidad en claridad. Convertir ideas en sistemas. Hacer que las cosas sucedan.',
+    mision: 'Construir el puente entre la experiencia industrial y los sistemas inteligentes del futuro, ayudando a empresas a escalar procesos, decisiones y resultados mediante automatización e inteligencia artificial.'
+  },
+  {
+    nombre: 'Mari',
+    iniciales: 'ML',
+    clase: 'Guardiana de la Experiencia',
+    foto: '',
+    historia: 'Una jugadora que pasó por dos mundos muy distintos, la industria alimenticia y el turismo, y en los dos aprendió lo mismo: un cliente necesita respuestas claras, a tiempo, y alguien que no desaparezca después de la venta.\n\nEn su aventura se especializó en atención al cliente y seguimiento postventa. Hoy es quien atiende a los clientes de Estudio Merlo en cada misión, desde el primer mensaje hasta mucho después de la entrega.',
+    desbloqueadas: ['Atención al cliente', 'Seguimiento postventa', 'Gestión comercial'],
+    enDesarrollo: ['Agentes de IA para atención al cliente', 'Automatización de seguimientos'],
+    especial: 'Que ningún mensaje quede sin respuesta',
+    mision: 'Que cada cliente se sienta acompañado antes, durante y después de cada misión.'
+  }
+];
