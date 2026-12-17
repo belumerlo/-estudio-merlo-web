@@ -1,0 +1,62 @@
+// =====================================================================
+//  MISIONES
+//  Para agregar una misión nueva: copiá un bloque { ... }, pegalo
+//  debajo del último (separado por una coma) y cambiá los textos.
+//
+//  estado: 'cumplida'  -> insignia verde "Misión cumplida"
+//          'en curso'  -> insignia azul "En curso"
+//
+//  El contador ("X misiones cumplidas · Y en curso") se calcula solo.
+// =====================================================================
+
+window.MISIONES = [
+  {
+    rubro: 'Industria · Rotomoldeo',
+    titulo: 'Fábrica de puffs, reposeras y baúles para camionetas',
+    descripcion: 'Rediseñamos el sitio web completo y automatizamos la gestión de pedidos y el ciclo completo del producto.',
+    etiquetas: ['Web', 'Automatización', 'Gestión de pedidos'],
+    estado: 'cumplida'
+  },
+  {
+    rubro: 'Industria alimenticia',
+    titulo: 'Planta de producción de alimentos',
+    descripcion: 'Desarrollamos apps para digitalizar los controles de planta y reportes que se generan y actualizan solos.',
+    etiquetas: ['Apps', 'Reportes automatizados'],
+    estado: 'cumplida'
+  },
+  {
+    rubro: 'Agro · Logística',
+    titulo: 'Transporte de rollos de alimento para animales',
+    descripcion: 'Estamos desarrollando su nuevo sitio web para mostrar el servicio y recibir consultas.',
+    etiquetas: ['Web'],
+    estado: 'en curso'
+  },
+  {
+    rubro: 'Reciclaje',
+    titulo: 'Empresa de reciclado de materiales',
+    descripcion: 'Estamos desarrollando su nuevo sitio web para mostrar el servicio y recibir consultas.',
+    etiquetas: ['Web'],
+    estado: 'en curso'
+  },
+  {
+    rubro: 'Moda · Alta costura',
+    titulo: 'Atelier de vestidos',
+    descripcion: 'Desarrollamos una app a medida para controlar el stock de vestidos y telas, pensada para crecer con nuevos módulos de clientes y cobros.',
+    etiquetas: ['App a medida', 'Control de stock'],
+    estado: 'en curso'
+  },
+  {
+    rubro: 'Automotor',
+    titulo: 'App de gestión para el rubro automotor',
+    descripcion: 'Estamos desarrollando una app a medida para digitalizar su gestión y dejar atrás las planillas.',
+    etiquetas: ['Apps'],
+    estado: 'en curso'
+  },
+  {
+    rubro: 'Industria · Tratamiento de agua',
+    titulo: 'Empresa de tratamiento de agua',
+    descripcion: 'Estamos desarrollando una app a medida para digitalizar sus controles y registros.',
+    etiquetas: ['Apps'],
+    estado: 'en curso'
+  }
+];
